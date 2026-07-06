@@ -212,12 +212,12 @@ export default function Footer({ settings: propSettings }: FooterProps) {
           <p className="text-background/50 text-xs text-center">
             Powered by{" "}
             <a
-              href="https://flowncreatives.org"
+              href="https://theaioriginlab.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-secondary hover:text-secondary/80 transition-colors font-medium"
             >
-              The Flown Creatives
+              The Origin Lab
             </a>
           </p>
         </div>
